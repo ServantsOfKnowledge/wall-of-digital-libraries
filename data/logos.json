@@ -1,1 +1,218 @@
-{}
+{
+"aozora": {
+"from": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Aozora_Bunko_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+"src": "assets/logos/aozora.png"
+},
+"arquivo": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Arquivo.pt_logo.svg/330px-Arquivo.pt_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/arquivo.png"
+},
+"arxiv": {
+"from": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+"src": "assets/logos/arxiv.png"
+},
+"asb-za": {
+"from": "https://www.africanstorybook.org/images/apple-icon-180x180.png",
+"src": "assets/logos/asb-za.png"
+},
+"austlii": {
+"from": "https://icons.duckduckgo.com/ip3/www.austlii.edu.au.ico",
+"src": "assets/logos/austlii.png"
+},
+"ba-ia": {
+"from": "https://www.bibalex.org/favicon.ico",
+"src": "assets/logos/ba-ia.ico"
+},
+"bhl": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/BHL-Combined.svg/330px-BHL-Combined.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/bhl.png"
+},
+"bodleian-digital": {
+"from": "https://digital.bodleian.ox.ac.uk/icons/apple-touch-icon.png",
+"src": "assets/logos/bodleian-digital.png"
+},
+"canadiana": {
+"from": "https://www.canadiana.ca/static/images/icons/180.png",
+"src": "assets/logos/canadiana.png"
+},
+"cervantes": {
+"from": "https://www.cervantesvirtual.com/favicon.ico",
+"src": "assets/logos/cervantes.ico"
+},
+"delpher": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Delpher_logo.svg/330px-Delpher_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/delpher.png"
+},
+"digivatlib": {
+"from": "https://digi.vatlib.it/resource/img/favicon.ico",
+"src": "assets/logos/digivatlib.ico"
+},
+"dloc": {
+"from": "https://dloc.com/portals/dloc/favicon.ico",
+"src": "assets/logos/dloc.ico"
+},
+"dpla": {
+"from": "https://dp.la/static/favicons/apple-touch-icon.png",
+"src": "assets/logos/dpla.png"
+},
+"e-codices": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Logo_d%27e-codices.jpg/330px-Logo_d%27e-codices.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/e-codices.jpg"
+},
+"e-rara": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/E-rara-digitale-bibliothek-v2.svg/330px-E-rara-digitale-bibliothek-v2.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/e-rara.png"
+},
+"eap": {
+"from": "https://eap.bl.uk/themes/custom/eap/favicon.ico",
+"src": "assets/logos/eap.ico"
+},
+"europeana": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Europeana_logo_black.svg/330px-Europeana_logo_black.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/europeana.png"
+},
+"gallica": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Logo_BnF.svg/330px-Logo_BnF.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/gallica.png"
+},
+"hal": {
+"from": "https://hal.science/favicon.ico",
+"src": "assets/logos/hal.ico"
+},
+"hathi": {
+"from": "https://icons.duckduckgo.com/ip3/www.hathitrust.org.ico",
+"src": "assets/logos/hathi.png"
+},
+"ia": {
+"from": "https://archive.org/offshoot_assets/apple-touch-icon.png",
+"src": "assets/logos/ia.png"
+},
+"imp": {
+"from": "https://indianmemoryproject.com/wp-content/uploads/2024/11/cropped-IMPLogo2024-180x180.png",
+"src": "assets/logos/imp.png"
+},
+"jstor": {
+"from": "https://icons.duckduckgo.com/ip3/www.jstor.org.ico",
+"src": "assets/logos/jstor.ico"
+},
+"librivox": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/LibriVox-logotype.svg/330px-LibriVox-logotype.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/librivox.png"
+},
+"loc-web": {
+"from": "https://icons.duckduckgo.com/ip3/www.loc.gov.ico",
+"src": "assets/logos/loc-web.ico"
+},
+"mdz": {
+"from": "https://icons.duckduckgo.com/ip3/www.digitale-sammlungen.de.ico",
+"src": "assets/logos/mdz.png"
+},
+"memoriachilena": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Memoriachilena.svg/330px-Memoriachilena.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/memoriachilena.png"
+},
+"ndl-dc": {
+"from": "https://icons.duckduckgo.com/ip3/dl.ndl.go.jp.ico",
+"src": "assets/logos/ndl-dc.ico"
+},
+"ndli": {
+"from": "https://icons.duckduckgo.com/ip3/ndl.iitkgp.ac.in.ico",
+"src": "assets/logos/ndli.ico"
+},
+"netarkivet": {
+"from": "https://www.kb.dk/themes/custom/kbdk/assets/favicons/favicon-256.png",
+"src": "assets/logos/netarkivet.png"
+},
+"nlb-sg": {
+"from": "https://icons.duckduckgo.com/ip3/eresources.nlb.gov.sg.ico",
+"src": "assets/logos/nlb-sg.ico"
+},
+"openlibrary": {
+"from": "https://openlibrary.org/static/images/openlibrary-180x180.png",
+"src": "assets/logos/openlibrary.png"
+},
+"padma": {
+"from": "https://pad.ma/static/png/icon.png",
+"src": "assets/logos/padma.png"
+},
+"paperspast": {
+"from": "https://icons.duckduckgo.com/ip3/paperspast.natlib.govt.nz.ico",
+"src": "assets/logos/paperspast.ico"
+},
+"pdl": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Panjab_Digital_Library_New_Logo.jpg/330px-Panjab_Digital_Library_New_Logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/pdl.jpg"
+},
+"perma": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Perma.cc_logo.svg/330px-Perma.cc_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/perma.png"
+},
+"persee": {
+"from": "https://www.persee.fr/favicon.ico",
+"src": "assets/logos/persee.ico"
+},
+"pg": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Project_Gutenberg_logo.svg/330px-Project_Gutenberg_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/pg.png"
+},
+"pmc": {
+"from": "https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/favicons/apple-touch-icon.png",
+"src": "assets/logos/pmc.png"
+},
+"polona": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Polona_logo.jpg/330px-Polona_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/polona.jpg"
+},
+"redalyc": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Redalyc_logo_2021.svg/330px-Redalyc_logo_2021.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/redalyc.png"
+},
+"rekhta": {
+"from": "https://rekhta.pc.cdn.bitgravity.com/content/images/favico.png",
+"src": "assets/logos/rekhta.png"
+},
+"runeberg": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Projekt_Runeberg_logo.png/330px-Projekt_Runeberg_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/runeberg.png"
+},
+"scielo": {
+"from": "https://www.scielo.org/static/images/favicons/apple-touch-icon.png",
+"src": "assets/logos/scielo.png"
+},
+"shodhganga": {
+"from": "https://shodhganga.inflibnet.ac.in/favicon.ico",
+"src": "assets/logos/shodhganga.ico"
+},
+"sok": {
+"from": "https://servantsofknowledge.in/assets/icons/apple-touch-icon.png",
+"src": "assets/logos/sok.png"
+},
+"storyweaver": {
+"from": "https://storyweaver.org.in/favicon.ico",
+"src": "assets/logos/storyweaver.ico"
+},
+"swh": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Software-heritage-logo-title.svg/330px-Software-heritage-logo-title.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/swh.png"
+},
+"tamilvu": {
+"from": "https://www.tamilvu.org/sites/default/files/favicon-32x32_1.png",
+"src": "assets/logos/tamilvu.png"
+},
+"trove": {
+"from": "https://icons.duckduckgo.com/ip3/trove.nla.gov.au.ico",
+"src": "assets/logos/trove.png"
+},
+"ukwa": {
+"from": "https://www.webarchive.org.uk/images/logo/ukwa-favicon.svg",
+"src": "assets/logos/ukwa.svg"
+},
+"wmf": {
+"from": "https://wikisource.org/static/favicon/wikisource.ico",
+"src": "assets/logos/wmf.ico"
+},
+"zenodo": {
+"from": "https://zenodo.org/static/apple-touch-icon-180.png",
+"src": "assets/logos/zenodo.png"
+}
+}
