@@ -61,7 +61,9 @@ WALLS = {
                   ('languages', r'sanskrit|tamil|kannada|telugu|urdu|hindi|bengali|bangla|punjabi|marathi|malayalam|gujarati|odia|assamese|nepali|sinhala|tibetan|indic\b'),
                   ('books', r'e-?books?|gutenberg|wikisource|texts?\b|literature|poetry'),
                   ('national', r'national|nationale|nacional|nazionale|narodow|state library|europeana|gallica|trove|polona|delpher')],
-        'drop': r'^$',
+        # open-data portals and the personal fonds of one archive sit under the same Wikidata classes: not digital libraries
+        'drop': r'open ?data|opendata|öppna data|offene daten|datos abiertos|dati aperti|données ouvertes|data ?portal|data catalogue|data catalog|geoportal|geodata|\bgis\b|clearinghouse|sunshine|govdata|^data[ .]|\bdata\.',
+        'plain_archive': r'\barchiv(e|es|o)?$',
         'chain': False,
         'other': 'digital',
         # online-only: most have no point of their own, so also take the point (or headquarters' point) of the body that runs or owns it
@@ -103,6 +105,8 @@ def rows_for(c, borrowed, via='wdt:P276|wdt:P159|wdt:P131'):
 
 
 def keep(name, parents, cfg):
+    if cfg.get('plain_archive') and re.search(cfg['plain_archive'], name, re.I) and not re.search(cfg['name'], name, re.I):
+        return False  # "<person> Archive": a collection inside an archive, not a digital library
     return not (re.search(cfg['drop'], name, re.I) or (cfg['chain'] and parents))
 
 
@@ -166,6 +170,8 @@ if __name__ == '__main__':
         assert re.search(f['museum_name'], 'Norsk Folkemuseum', re.I) and not re.search(f['museum_name'], 'Stadtmuseum Leonding', re.I)
         d = WALLS['digital']
         assert [kind_of(n, d['kinds'], 'digital') for n in ['UK Web Archive', 'arXiv preprint repository', 'Digital Scriptorium manuscripts', 'Rekhta Urdu poetry', 'Project Gutenberg e-books', 'Biblioteca Nacional Digital', 'Some Collection']] == ['web', 'research', 'manuscripts', 'languages', 'books', 'national', 'digital']
+        assert not keep('Alingsås open data portal', 0, d) and not keep('Dora Gad Archive', 0, d) and not keep('data.grandlyon.com', 0, d)
+        assert keep('Connecticut Digital Archive', 0, d) and keep('UK Web Archive', 0, d) and keep('HathiTrust', 0, d)
         assert re.search(d['name'], 'Biblioteca Digital Hispánica', re.I) and not re.search(d['name'], 'Bodleian Library', re.I)
         print('ok')
     else:
