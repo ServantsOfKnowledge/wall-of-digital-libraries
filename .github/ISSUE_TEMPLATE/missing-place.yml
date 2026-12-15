@@ -1,0 +1,32 @@
+name: Add a missing place
+description: Suggest a digital library or web archive that should be on Wall of Digital Libraries
+title: "Add: "
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping Wall of Digital Libraries grow. Only the place's public details are needed, so please don't share anything personal.
+  - type: input
+    id: name
+    attributes: { label: Name of the place }
+    validations: { required: true }
+  - type: input
+    id: city
+    attributes: { label: City of the people who run it }
+    validations: { required: true }
+  - type: input
+    id: country
+    attributes: { label: Country }
+    validations: { required: true }
+  - type: input
+    id: website
+    attributes: { label: Website (optional) }
+  - type: input
+    id: map
+    attributes:
+      label: Wikidata, OpenStreetMap or map link (optional)
+      description: Helps us put it in the right spot.
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs on the wall (optional)
+      description: What does it hold, and how can people read or help? Any hidden treasures?
