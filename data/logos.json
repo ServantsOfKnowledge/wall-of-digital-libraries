@@ -1,4 +1,8 @@
 {
+"abhilekh": {
+"from": "https://www.abhilekh-patal.in/images/favicon-icon.png",
+"src": "assets/logos/abhilekh.png"
+},
 "aozora": {
 "from": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Aozora_Bunko_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
 "src": "assets/logos/aozora.png"
@@ -68,8 +72,8 @@
 "src": "assets/logos/eap.ico"
 },
 "europeana": {
-"from": "https://icons.duckduckgo.com/ip3/www.europeana.eu.ico",
-"src": "assets/logos/europeana.ico"
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Europeana_logo_black.svg/330px-Europeana_logo_black.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/europeana.png"
 },
 "gallica": {
 "from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Logo_BnF.svg/330px-Logo_BnF.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
@@ -124,7 +128,7 @@
 "src": "assets/logos/netarkivet.png"
 },
 "nlb-sg": {
-"from": "https://eresources.nlb.gov.sg/favicon.ico",
+"from": "https://icons.duckduckgo.com/ip3/eresources.nlb.gov.sg.ico",
 "src": "assets/logos/nlb-sg.ico"
 },
 "openlibrary": {
@@ -196,7 +200,7 @@
 "src": "assets/logos/storyweaver.ico"
 },
 "swh": {
-"from": "https://www.softwareheritage.org/wp-content/uploads/2015/08/cropped-swh-logo-180x180.png?ver=1794325172",
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Software-heritage-logo-title.svg/330px-Software-heritage-logo-title.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
 "src": "assets/logos/swh.png"
 },
 "tamilvu": {
